@@ -1,0 +1,13 @@
+// 1. Sass 变量（仅供本文件复用）
+$--main-color: #699CF0 !default;
+
+// 2. 生成 CSS 变量给外界用
+:root {
+  --simple-primary: #{$--main-color};  // #{} 把 Sass 变量插值到 CSS
+}
+
+// 3. 随便写个全局类验证
+.simple-btn {
+  background: var(--simple-primary);
+  border-radius: 4px;
+}

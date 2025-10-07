@@ -1,0 +1,10 @@
+:root {
+  --simple-primary: #699CF0;
+}
+
+.simple-btn {
+  background: var(--simple-primary);
+  border-radius: 4px;
+}
+
+/*# sourceMappingURL=style.css.map */
